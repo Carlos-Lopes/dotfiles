@@ -20,8 +20,8 @@ vim.opt.cursorline = true
 -- Always show the sign column
 vim.opt.signcolumn = "yes"
 
--- Show ruler at 120 chars
-vim.opt.colorcolumn = "120"
+-- Show ruler at 80, 120 chars
+vim.opt.colorcolumn = "80,120"
 
 -- Show invisible characters
 vim.opt.list = true

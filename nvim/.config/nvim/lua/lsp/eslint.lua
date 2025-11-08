@@ -1,4 +1,4 @@
-vim.lsp.config("eslint", {
+vim.lsp.config("eslint-language-server", {
   cmd = { "vscode-eslint-language-server", "--stdio" },
   filetypes = {
     "javascript",
@@ -118,4 +118,4 @@ vim.lsp.config("eslint", {
 })
 
 -- Enable ESLint LSP for matching buffers
-vim.lsp.enable("eslint")
+vim.lsp.enable("eslint-language-server")
