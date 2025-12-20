@@ -6,7 +6,7 @@ return {
       marks = true,
       registers = true,
     },
-    window = {
+    win = {
       border = "rounded",
     },
     layout = {
