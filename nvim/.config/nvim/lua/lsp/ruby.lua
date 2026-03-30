@@ -15,7 +15,7 @@
 ---@type vim.lsp.Config
 vim.lsp.config("ruby-language-server", {
   cmd = { "bundle", "exec", "ruby-lsp" },
-  filetypes = { "ruby", "eruby", "Fastfile" },
+  filetypes = { "ruby", "eruby" },
   root_markers = { "Gemfile", ".git" },
   init_options = {
     formatter = "standard",

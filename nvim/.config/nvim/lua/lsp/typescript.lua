@@ -27,10 +27,8 @@ vim.lsp.config("typescript-language-server", {
   filetypes = {
     "javascript",
     "javascriptreact",
-    "javascript.jsx",
     "typescript",
     "typescriptreact",
-    "typescript.tsx",
   },
   capabilities = capabilities,
   root_dir = function(bufnr, on_dir)

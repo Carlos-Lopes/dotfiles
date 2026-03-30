@@ -3,10 +3,8 @@ vim.lsp.config("eslint-language-server", {
   filetypes = {
     "javascript",
     "javascriptreact",
-    "javascript.jsx",
     "typescript",
     "typescriptreact",
-    "typescript.tsx",
     "vue",
     "svelte",
     "astro",

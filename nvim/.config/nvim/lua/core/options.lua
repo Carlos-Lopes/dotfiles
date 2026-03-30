@@ -5,6 +5,16 @@ vim.g.have_nerd_font = true
 vim.g.mapleader = " "
 vim.g.maplocalleader = "\\"
 
+-- Disable unused providers
+vim.g.loaded_node_provider = 0
+vim.g.loaded_perl_provider = 0
+vim.g.loaded_python3_provider = 0
+vim.g.loaded_ruby_provider = 0
+
+-- Disable built-in vim.pack (using lazy.nvim instead)
+-- TODO: MIGRATE FROM LAZY TO VIM PACK
+vim.g.loaded_pack = 1
+
 -- Ignore these directories or files in netrw
 vim.g.netrw_list_hide = [[.bundle,.expo,.git,.idea,.vscode,node_modules,vendor]]
 
@@ -20,15 +30,15 @@ vim.opt.cursorline = true
 -- Always show the sign column
 vim.opt.signcolumn = "yes"
 
--- Show ruler at 80, 120 chars
-vim.opt.colorcolumn = "80,120"
+-- Show ruler
+vim.opt.colorcolumn = "120,240"
 
 -- Show invisible characters
 vim.opt.list = true
 vim.opt.listchars = {
   tab = "» ",
   trail = "·",
-  nbsp = "␣"
+  nbsp = "␣",
 }
 
 -- Don’t show mode (use statusline instead)
