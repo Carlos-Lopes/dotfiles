@@ -24,7 +24,8 @@ vim.api.nvim_create_autocmd("PackChanged", { callback = hooks })
 vim.pack.add({
   { src = "https://github.com/goolord/alpha-nvim", name = "alpha" },
 
-  { src = "https://github.com/LunarVim/bigfile.nvim", name = "bigfile" },
+  { src = "https://github.com/selimacerbas/live-server.nvim", name = "live-server" },
+  { src = "https://github.com/selimacerbas/markdown-preview.nvim", name = "markdown-preview" },
 
   { src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
 
@@ -75,14 +76,15 @@ vim.pack.add({
   { src = "https://github.com/folke/which-key.nvim", name = "which-key" },
 })
 
-require("plugins.comment")
 require("plugins.alpha")
-require("plugins.bigfile")
+require("plugins.markdown-preview")
 require("plugins.catppuccin")
+require("plugins.comment")
 require("plugins.gitsigns")
 require("plugins.lualine")
 require("plugins.nvim-cmp")
 require("plugins.nvim-treesitter")
+require("plugins.nvim-ts-autotag")
 require("plugins.telescope")
 require("plugins.todo-comments")
 require("plugins.twoslash-queries")

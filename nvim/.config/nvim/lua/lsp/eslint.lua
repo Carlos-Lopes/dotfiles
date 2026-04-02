@@ -38,7 +38,7 @@ vim.lsp.config("eslint-language-server", {
   on_attach = function(client, bufnr)
     -- Creates a buffer-local command `:LspEslintFixAll` that tells the ESLint LSP to
     -- automatically apply all fixable linting errors to the current buffer
-    vim.api.nvim_buf_create_user_command(0, "LspEslintFixAll", function()
+    vim.api.nvim_buf_create_user_command(bufnr, "LspEslintFixAll", function()
       client:request_sync("workspace/executeCommand", {
         command = "eslint.applyAllFixes",
         arguments = {

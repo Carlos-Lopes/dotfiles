@@ -31,6 +31,9 @@ vim.lsp.config("lua-language-server", {
           "lua/?/init.lua",
         },
       },
+      diagnostics = {
+        globals = { "vim" },
+      },
       -- Make the server aware of Neovim runtime files
       workspace = {
         checkThirdParty = false,

@@ -26,6 +26,6 @@ require("gitsigns").setup({
     nmap("<leader>hd", gs.diffthis, "Show diff for the current file")
     nmap("<leader>tb", gs.toggle_current_line_blame, "Toggle line blame")
     nmap("<leader>td", gs.toggle_deleted, "Toggle deleted lines")
-    nmap("<leader>tw", gs.toggle_word_diff, "Toggle dord diff")
+    nmap("<leader>tw", gs.toggle_word_diff, "Toggle word diff")
   end,
 })

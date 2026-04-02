@@ -76,11 +76,13 @@ vim.api.nvim_create_autocmd("LspAttach", {
     -- Symbols
     nmap("<leader>ds", builtin.lsp_document_symbols, "Document Symbols")
 
-    -- Diagnostics
-    nmap("<leader>D", function()
+    -- Show diagnostic messages in a floating window
+    -- <leader>de opens a floating window showing the error/warning at the current cursor position.
+    -- Useful when working with LSP (Language Server Protocol) to quickly see detailed diagnostics.
+    nmap("<leader>dE", function()
       builtin.diagnostics({ bufnr = 0 })
     end, "Buffer Diagnostics")
-    nmap("<leader>d", vim.diagnostic.open_float, "Line Diagnostics")
+    nmap("<leader>de", vim.diagnostic.open_float, "Line Diagnostics")
 
     if not client or not client.server_capabilities then
       return
@@ -95,7 +97,7 @@ vim.api.nvim_create_autocmd("LspAttach", {
 
     -- Highlight references of the word under the cursor when it rests there for a little while.
     if client.server_capabilities.documentHighlightProvider then
-      local group = vim.api.nvim_create_augroup("LspHighlightGroup", { clear = false })
+      local group = vim.api.nvim_create_augroup("LspHighlightGroup", { clear = true })
 
       vim.api.nvim_create_autocmd({ "CursorHold", "CursorHoldI" }, {
         group = group,
@@ -152,8 +154,8 @@ vim.diagnostic.config({
 })
 
 require("lsp.bash")
+require("lsp.c")
 require("lsp.eslint")
-require("lsp.html")
 require("lsp.json")
 require("lsp.lua")
 require("lsp.ruby")

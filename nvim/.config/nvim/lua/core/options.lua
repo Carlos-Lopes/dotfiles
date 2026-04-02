@@ -78,7 +78,6 @@ vim.opt.undofile = true
 
 -- Performance & Misc
 vim.opt.termguicolors = true    -- Enable 24-bit RGB color support
-vim.opt.lazyredraw = true       -- Don’t redraw while executing macros for speed
 vim.opt.clipboard = "unnamedplus" -- Use system clipboard for all yank/paste operations
 
 -- Remove background color from Normal highlight group
