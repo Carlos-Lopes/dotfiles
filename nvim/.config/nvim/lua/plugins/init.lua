@@ -22,10 +22,12 @@ end
 vim.api.nvim_create_autocmd("PackChanged", { callback = hooks })
 
 vim.pack.add({
+  -- Alpha Start Screen
   { src = "https://github.com/goolord/alpha-nvim", name = "alpha" },
 
-  { src = "https://github.com/selimacerbas/live-server.nvim", name = "live-server" },
-  { src = "https://github.com/selimacerbas/markdown-preview.nvim", name = "markdown-preview" },
+  -- Markdown Preview
+  { src = "https://github.com/selimacerbas/kitehost.nvim", name = "kitehost" },
+  { src = "https://github.com/selimacerbas/mdkite.nvim", name = "mdkite" },
 
   { src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
 
