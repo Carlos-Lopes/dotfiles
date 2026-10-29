@@ -4,3 +4,8 @@ node_modules/
 npm-debug.log
 yarn-error.log
 
+
+# ~/.config symlinks to nvim/.config, so other tools write here (incl. credentials).
+# Track only the nvim config.
+/nvim/.config/*
+!/nvim/.config/nvim/
