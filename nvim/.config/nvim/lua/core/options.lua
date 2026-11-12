@@ -24,7 +24,8 @@ vim.g.netrw_list_hide = [[.bundle,.expo,.git,.idea,.vscode,node_modules,vendor]]
 vim.opt.number = true
 vim.opt.relativenumber = true
 -- Customize the status column (line numbers + signs)
-vim.opt.statuscolumn = "%s %3{v:lnum} %2{v:relnum} "
+-- vim.opt.statuscolumn = "%s %3{v:lnum} %2{v:relnum} "
+vim.opt.statuscolumn = "%s %3{v:lnum} "
 
 -- Highlight the current line to improve cursor tracking
 vim.opt.cursorline = true
