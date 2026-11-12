@@ -1,3 +1,7 @@
+local function get_cwd_name()
+  return vim.fn.fnamemodify(vim.fn.getcwd(), ":t")
+end
+
 require("lualine").setup({
   options = {
     icons_enabled = vim.g.have_nerd_font or false,
@@ -9,6 +13,7 @@ require("lualine").setup({
   sections = {
     lualine_a = { "mode" },
     lualine_b = {
+      { get_cwd_name },
       "branch",
       {
         "diagnostics",
