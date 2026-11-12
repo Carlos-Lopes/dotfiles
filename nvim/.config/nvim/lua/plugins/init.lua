@@ -29,6 +29,7 @@ vim.pack.add({
   { src = "https://github.com/selimacerbas/kitehost.nvim", name = "kitehost" },
   { src = "https://github.com/selimacerbas/mdkite.nvim", name = "mdkite" },
 
+  -- Catppuccin Theme
   { src = "https://github.com/catppuccin/nvim", name = "catppuccin" },
 
   { src = "https://github.com/numToStr/Comment.nvim", name = "Comment" },
@@ -40,11 +41,8 @@ vim.pack.add({
   { src = "https://github.com/nvim-tree/nvim-web-devicons", name = "nvim-web-devicons" },
   { src = "https://github.com/nvim-lualine/lualine.nvim", name = "lualine" },
 
-  {
-    src = "https://github.com/L3MON4D3/LuaSnip",
-    name = "LuaSnip",
-    version = "v2.4.1",
-  },
+  { src = "https://github.com/L3MON4D3/LuaSnip", name = "LuaSnip", version = "v2.4.1" },
+
   { src = "https://github.com/saadparwaiz1/cmp_luasnip", name = "cmp_luasnip" },
   { src = "https://github.com/hrsh7th/cmp-buffer", name = "cmp-buffer" },
   { src = "https://github.com/hrsh7th/cmp-path", name = "cmp-path" },
@@ -58,11 +56,7 @@ vim.pack.add({
   -- requirements installed.
   { src = "https://github.com/nvim-telescope/telescope-fzf-native.nvim", name = "telescope-fzf-native" },
   { src = "https://github.com/nvim-telescope/telescope-ui-select.nvim", name = "telescope-ui-select" },
-  {
-    src = "https://github.com/nvim-telescope/telescope.nvim",
-    name = "telescope",
-    version = "v0.2.2",
-  },
+  { src = "https://github.com/nvim-telescope/telescope.nvim", name = "telescope", version = "v0.2.2" },
 
   { src = "https://github.com/folke/todo-comments.nvim", name = "todo-comments" },
 
