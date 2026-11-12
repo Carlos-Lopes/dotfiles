@@ -11,6 +11,7 @@ vim.api.nvim_create_autocmd("FileType", {
     "gitignore",
     "go",
     "html",
+    "java",
     "javascript",
     "jq",
     "jsdoc",
@@ -156,10 +157,11 @@ vim.diagnostic.config({
 require("lsp.bash")
 require("lsp.c")
 require("lsp.eslint")
+require("lsp.java")
 require("lsp.json")
 require("lsp.lua")
-require("lsp.ruby")
 require("lsp.rubocop")
+require("lsp.ruby")
 require("lsp.stylua")
 require("lsp.typescript")
 require("lsp.yaml")
