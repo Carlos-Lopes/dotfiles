@@ -34,6 +34,8 @@ vim.lsp.config("lua-language-server", {
       diagnostics = {
         globals = { "vim" },
       },
+      -- Leave formatting to stylua (lsp/stylua.lua), which honors .stylua.toml.
+      format = { enable = false },
       -- Make the server aware of Neovim runtime files
       workspace = {
         checkThirdParty = false,
