@@ -10,7 +10,7 @@
       "version": "'v2.4.1'"
     },
     "alpha": {
-      "rev": "4ba26e41990c11620c96c0e1cff20eab65efde4a",
+      "rev": "764cb9e230ac64c22074085a89dfc2b59ef42ea0",
       "src": "https://github.com/goolord/alpha-nvim"
     },
     "catppuccin": {
@@ -38,7 +38,7 @@
       "src": "https://github.com/tpope/vim-fugitive"
     },
     "gitsigns": {
-      "rev": "ef707fb93301a9b856f36eae4c8f56f5b988a794",
+      "rev": "18afa45c4ca6dc8aaf6dacaca7559fc5c290cb48",
       "src": "https://github.com/lewis6991/gitsigns.nvim"
     },
     "kitehost": {
@@ -50,7 +50,7 @@
       "src": "https://github.com/nvim-lualine/lualine.nvim"
     },
     "mdkite": {
-      "rev": "dded03dc6cce87364b48260b2ffbace575a6add7",
+      "rev": "ea65117cba18469d65d876fcb7c14fc740b748b4",
       "src": "https://github.com/selimacerbas/mdkite.nvim"
     },
     "nvim": {
@@ -62,7 +62,7 @@
       "src": "https://github.com/hrsh7th/nvim-cmp"
     },
     "nvim-treesitter": {
-      "rev": "19bdfc04f40ed2ccb3340591d125f759b0406875",
+      "rev": "a7250f678e38943f12cd72c6d962ad564626c0aa",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter"
     },
     "nvim-ts-autotag": {
@@ -70,7 +70,7 @@
       "src": "https://github.com/windwp/nvim-ts-autotag"
     },
     "nvim-web-devicons": {
-      "rev": "0dc0cfb0c6858041174a53c7aa4adaf65e994b3c",
+      "rev": "ff24e6b2dca4468aceb55418aa6938273dadb8eb",
       "src": "https://github.com/nvim-tree/nvim-web-devicons"
     },
     "plenary": {
@@ -95,7 +95,7 @@
       "src": "https://github.com/folke/todo-comments.nvim"
     },
     "treesitter-context": {
-      "rev": "8decd73460d26ef0a0befb745d022dd1fc2c38b8",
+      "rev": "67f432e59ebddc2a65535b81750cb68e73d11e01",
       "src": "https://github.com/nvim-treesitter/nvim-treesitter-context"
     },
     "treesitter-textobjects": {
@@ -107,7 +107,7 @@
       "src": "https://github.com/marilari88/twoslash-queries.nvim"
     },
     "vim-test": {
-      "rev": "b2166d3934889747ef903ebc7b5079acf8e20c47",
+      "rev": "53ee39dd978021953dc583ad2231e6fa96f0e0bc",
       "src": "https://github.com/vim-test/vim-test"
     },
     "which-key": {
